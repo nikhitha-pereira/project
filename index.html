@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#c7a7ff">
+
+  <title>WELLORA – Know What's Inside</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css?v=8">
+
+  <style>
+    #google_translate_element {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+    }
+
+    .goog-te-banner-frame,
+    .skiptranslate {
+      display: none !important;
+    }
+
+    body {
+      top: 0 !important;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div id="ambient-orbs">
+    <i></i><i></i><i></i><i></i><i></i>
+  </div>
+
+  <div id="wellora-intro">
+    <div class="intro-orb">🌿</div>
+    <h1>WELLORA</h1>
+    <p>Know What's Inside. Choose What's Right.</p>
+    <div class="intro-loader"></div>
+  </div>
+
+  <div id="google_translate_element"></div>
+
+  <div id="app"></div>
+  <div id="toast" role="status"></div>
+
+  <script>
+    function googleTranslateElementInit() {
+      new google.translate.TranslateElement({
+        pageLanguage: 'en',
+        includedLanguages: 'hi,kn,ta,te,ml,mr,gu,bn,pa,ur,or,as,es,fr,de,pt,ar,zh-CN,ja,ko',
+        autoDisplay: false
+      }, 'google_translate_element');
+    }
+  </script>
+
+  <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+  <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/tesseract.min.js"></script>
+
+  <script src="app.js?v=8"></script>
+
+</body>
+</html>
